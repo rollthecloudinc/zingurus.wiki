@@ -1,0 +1,3 @@
+https://www.sitepoint.com/community/t/what-framework-to-use-for-creating-an-android-native-app/386656
+
+No one on this site knows what they are talking about. The ts tge bling leading the bling in sitepoint. Championing technology that destroys the environment as they spew perpetuate false infuriation. It’s sickening. It will be stopped. Sitepoint is done. Over. Time for new companies to rise up that care about the future and promote green practices. Not this outdated loyalty to destruction tech like php.
