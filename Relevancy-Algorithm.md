@@ -19,3 +19,7 @@ This document will discuss the architecture of a relevancy algorithm for zings a
       * report types
 * engagment profiles
   * rollup enagagement / activity for individual user
+* malicous activity
+  * over zelous
+  * spammers
+    * excessive reports/flags to and from perhaps
