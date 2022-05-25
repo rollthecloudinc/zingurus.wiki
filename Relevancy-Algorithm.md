@@ -7,6 +7,10 @@ The relevancy algorithm can also be generisized in a way that it can be used for
 The search could also be created in the browser however I think there are just way to many security risks keeping the seach open ended like that. Its far better to limit to input and control the search on the back-end.
 
 * recently posted
+* filters
+  * hard and soft filtering
+    * this will be different for different content
+      * ads vs. zings, ad types have different fields etc.
 * topics
   * association / relationship - relative
     * zings can be directly related to content
