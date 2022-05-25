@@ -8,24 +8,24 @@ The search could also be created in the browser however I think there are just w
 
 # Relevancy Categories
 
-# Filters
+## Filters
 
   * hard and soft filtering
     * this will be different for different content
       * ads vs. zings, ad types have different fields etc.
 
-# Topics
+## Topics
 
   * association / relationship - relative
     * zings can be directly related to content
 
-# Originality
+## Originality
 
   * links
     * first of kind or one of many
       * first person talking about entity has priority over copiers or late to play actors
 
-Engagement
+## Engagement
 
   * visits
     * reads
@@ -37,11 +37,11 @@ Engagement
     * reports
       * report types
 
-# Influence
+## Influence
 
   * rollup enagagement / activity for individual user
 
-# Intent
+## Intent
   * malicous
     * spammers
       * excessive reports/flags to and from perhaps
