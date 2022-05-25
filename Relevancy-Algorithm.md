@@ -6,19 +6,27 @@ The relevancy algorithm can also be generisized in a way that it can be used for
 
 The search could also be created in the browser however I think there are just way to many security risks keeping the seach open ended like that. Its far better to limit to input and control the search on the back-end.
 
-* recently posted
-* filters
+# Relevancy Categories
+
+# Filters
+
   * hard and soft filtering
     * this will be different for different content
       * ads vs. zings, ad types have different fields etc.
-* topics
+
+# Topics
+
   * association / relationship - relative
     * zings can be directly related to content
-* originality
+
+# Originality
+
   * links
     * first of kind or one of many
       * first person talking about entity has priority over copiers or late to play actors
-* engagement
+
+Engagement
+
   * visits
     * reads
     * interacts
@@ -28,9 +36,15 @@ The search could also be created in the browser however I think there are just w
     * likes
     * reports
       * report types
-* engagment profiles
+
+# Influence
+
   * rollup enagagement / activity for individual user
-* malicous activity
-  * over zelous
-  * spammers
-    * excessive reports/flags to and from perhaps
+
+# Intent
+  * malicous
+    * spammers
+      * excessive reports/flags to and from perhaps
+  * revenue / advert
+  * spam
+  * annoying
