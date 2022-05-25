@@ -6,6 +6,10 @@ The relevancy algorithm can also be generisized in a way that it can be used for
 
 The search could also be created in the browser however I think there are just way to many security risks keeping the seach open ended like that. Its far better to limit to input and control the search on the back-end.
 
+https://github.com/verti-go/main
+
+* Created issue to replace bonsai with aws open search
+
 # Relevancy Categories
 
 ## Filters
