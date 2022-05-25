@@ -1,0 +1,1 @@
+This document will discuss the architecture of a relevancy algorithm for zings and beyond.
