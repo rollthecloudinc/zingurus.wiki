@@ -9,3 +9,9 @@ This document will discuss the architecture of a relevancy algorithm for zings a
     * interacts
       * responds
       * rezing
+  * flags
+    * likes
+    * reports
+      * report types
+* engagment profiles
+  * rollup enagagement / activity for individual user
