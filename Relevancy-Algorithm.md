@@ -55,6 +55,9 @@ https://github.com/verti-go/main
 
 ## Activity
 
+* factored in users engagment and quality of engagement - not just span bots
+* devaluation of content detected as spam with full transparency and arbitration process for false positives.
+
 ## Nobility
 
 * status
