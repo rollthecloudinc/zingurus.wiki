@@ -52,3 +52,12 @@ https://github.com/verti-go/main
   * revenue / advert
   * spam
   * annoying
+
+## Activity
+
+## Nobility
+
+* status
+  * kings message higher than peasant (an example)
+  * special flags to promote content
+    * could be paid or subscription feature with multiple tiers.
